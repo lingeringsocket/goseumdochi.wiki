@@ -10,8 +10,11 @@ Get source code and dependencies:
     export ANDROID_HOME=$HOME/.android/sbt/sdk
     git clone https://github.com/lingeringsocket/goseumdochi.git
     cd goseumdochi
+    # fetch the latest Sphero Android SDK since it's not available via Maven
     wget -O android/libs/RobotLibrary.jar https://github.com/orbotix/Sphero-Android-SDK/raw/master/library/RobotLibrary.jar
     sbt clean
+
+(Note that if you already have the Android SDK installed, make sure ANDROID_HOME is set accordingly.  If you don't, then the steps above will install it automatically to the location specified.  Add the ANDROID_HOME setting to your .bashrc so that the build will continue to work in future shell sessions.)
 
 Build and test platform-independent base:
 
