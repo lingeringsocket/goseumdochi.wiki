@@ -31,4 +31,8 @@ This should produce `$HOME/goseumdochi/android/target/android/output/goseumdochi
 
 To install your build on your phone, connect your phone via USB cable and
 
-    sbt android/install
+    sbt android/android:install
+
+Or to install and run in one step:
+
+    sbt android/run
