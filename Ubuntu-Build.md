@@ -22,17 +22,21 @@ Build and test platform-independent base:
 
 (All unit tests should pass.)
 
-Build Android:
+Build Android common library:
 
     sbt android/clean
-    sbt android/android:package-debug
+    sbt android/compile
 
-This should produce `$HOME/goseumdochi/android/target/android/output/goseumdochi-android-debug.apk`.
+Build Android app Watchdog for Sphero:
+    sbt watchdog/clean
+    sbt watchdog/android:package-debug
+
+This should produce `$HOME/goseumdochi/watchdog/target/android/output/goseumdochi-watchdog-debug.apk`.
 
 To install your build on your phone, connect your phone via USB cable and
 
-    sbt android/android:install
+    sbt watchdog/android:install
 
 Or to install and run in one step:
 
-    sbt android/run
+    sbt watchdog/run
