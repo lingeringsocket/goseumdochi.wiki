@@ -28,6 +28,7 @@ Build Android common library:
     sbt android/compile
 
 Build Android app Watchdog for Sphero:
+
     sbt watchdog/clean
     sbt watchdog/android:package-debug
 
