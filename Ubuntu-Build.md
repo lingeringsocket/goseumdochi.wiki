@@ -34,6 +34,11 @@ Build Android app Watchdog for Sphero:
 
 This should produce `$HOME/goseumdochi/watchdog/target/android/output/goseumdochi-watchdog-debug.apk`.
 
+Build Android app RollWithMe for Sphero:
+
+    sbt leash/clean
+    sbt leash/android:package-debug
+
 To install your build on your phone, connect your phone via USB cable and
 
     sbt watchdog/android:install
